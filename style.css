@@ -1,0 +1,75 @@
+.bab{
+    height: 80px;
+    width: 2880px;
+    background: rgb(255, 255, 255);
+    border: 1px solid rgb(255, 255, 255);
+    display: flex;
+}
+
+.bib{
+    height: 850px;
+    width: 2880px;
+    background: rgb(255, 255, 255); 
+    border: 1px solid rgb(255, 255, 255);
+}
+
+.bob{
+    height: 600px;
+    width: 2700px;
+    background-color: rgb(255, 255, 255);
+    margin-left: 6rem;
+    border: 1px solid rgb(255, 255, 255);
+    display: flex;
+}
+
+.cic{
+    height: 800px;
+    width: 2880px;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(255, 255, 255);
+
+}
+
+.viv{
+    height: 80px;
+    width: 150px;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(255, 255, 255);
+}
+
+.sisis{
+    height: 600px;
+    width: 675px;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(255, 255, 255);
+}
+
+.fif{
+    height: 590px;
+    width: 1500px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+}
+
+.box{
+    display: flex;
+    justify-content: center;
+}
+
+.box1{
+    display: flex;
+}
+
+.beb{
+    height: 500px;
+    width: 375px;
+    background-color: #ffffff;
+    border: 1px solid rgb(255, 255, 255);
+}
+
+.coc{
+     height: 180px;
+     width: 1470px;
+     background-color: aliceblue; 
+     margin-left: -1115px;  
+}
